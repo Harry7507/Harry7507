@@ -1,8 +1,16 @@
-# Hi there, I am Harshit👋
+# Hey, I am Harshit👋
+
+<a href="https://git.io/streak-stats">
+  <img align="right" src="https://streak-stats.demolab.com?user=Harry7507&theme=shadow-blue&hide_border=true&card_width=450&card_height=150" alt="GitHub Streak" />
+</a>
+
 ### Computer Science Student
+
  - Improving problem-solving skills
  - Building personal web projects
  - Exploring software development
+
+
 
 ## Tech Stack
 
